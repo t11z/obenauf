@@ -1,0 +1,8 @@
+{
+  "name": { "message": "Obenauf – Video Pop-out" },
+  "description": { "message": "Ein Klick, und das Video läuft in einem kleinen Fenster über allen anderen. Ohne Werbung, ohne Konto, ohne Tracking." },
+  "action": { "message": "Video auspoppen / zurückholen" },
+  "noVideo": { "message": "Auf dieser Seite wurde kein Video gefunden" },
+  "failed": { "message": "Dieses Video lässt sich nicht auspoppen" },
+  "blocked": { "message": "Chrome erlaubt auf dieser Seite keine Erweiterungen" }
+}

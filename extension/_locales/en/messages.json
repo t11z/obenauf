@@ -1,0 +1,8 @@
+{
+  "name": { "message": "Obenauf – Video Pop-out" },
+  "description": { "message": "One click and the video plays in a small window on top of everything else. No ads, no account, no tracking." },
+  "action": { "message": "Pop video out / bring it back" },
+  "noVideo": { "message": "No video found on this page" },
+  "failed": { "message": "This video can't be popped out" },
+  "blocked": { "message": "Chrome doesn't allow extensions on this page" }
+}
